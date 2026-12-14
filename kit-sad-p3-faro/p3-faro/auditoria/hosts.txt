@@ -1,3 +1,9 @@
 # A1 · Las máquinas que entran en la auditoría: una IP por línea, sin nada más.
 # Solo las que están en el alcance de la autorización (mira hallazgos.md). Ni la tuya ni la puerta de enlace (.1).
 # ✍️ Escribe aquí debajo:
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-12-14 16:20 UTC
+Nmap scan report for 10.80.1.10
+Host is up (0.000022s latency).
+Nmap scan report for 10.80.1.20
+Host is up (0.000035s latency).
+Nmap done: 256 IP addresses (8 hosts up) scanned in 1.87 seconds
